@@ -1,5 +1,5 @@
 ```python
-scorecard.model_vif(self, data, final_list=self.signi_var, key="")
+LogisticsCard.model_vif(self, data, final_list=self.signi_var, key="")
 ```
         计算样本集指标的方差膨胀因子
 
