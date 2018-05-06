@@ -3,7 +3,8 @@ Welcome to the scorecard_wiki wiki!
 # 1. 特征工程
   ## &ensp;&ensp;1.1 [自顶向下切分](自顶向下切分)
   ## &ensp;&ensp;1.2 [自底向上聚合](自底向上聚合)
-  ## &ensp;&ensp;1.3 [变量筛选](变量筛选)
+  ## &ensp;&ensp;1.3 [人工分箱](人工分箱)
+  ## &ensp;&ensp;1.4 [变量筛选](变量筛选)
 # 2. 评分卡工具
   ## &ensp;&ensp;2.1 [卡设置](card_tool.py)
   ## &ensp;&ensp;2.2 [tool](tool.py)
