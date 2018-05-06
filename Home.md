@@ -2,7 +2,7 @@ Welcome to the scorecard_wiki wiki!
 
 # 1. 特征工程
   ## &ensp;&ensp;1.1 [变量分箱](变量分箱)
-  ### &ensp;&ensp;1.1.1 [自顶向下切分分箱](自顶向下切分)
+  ### &ensp;&ensp;&ensp;1.1.1 [自顶向下切分分箱](自顶向下切分)
   ### &ensp;&ensp;1.1.2 [自底向上聚合分箱](自底向上聚合)
   ### &ensp;&ensp;1.1.3 [人工分箱](人工分箱)
   ## &ensp;&ensp;1.2 [变量筛选](变量筛选)
