@@ -1,6 +1,6 @@
 ```python
 from tool_box import tool
-single_filter(data, not_in_list=[]
+single_filter(data, not_in_list=[])
 ```
 # 1.线上单一阈值   
     计算指标的单一阈值
