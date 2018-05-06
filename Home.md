@@ -4,7 +4,7 @@ Welcome to the scorecard_wiki wiki!
   ## &ensp;&ensp;1.1 分箱前特征工程
   ## &ensp;&ensp;1.2 分箱后各种工程
 # 2. 变量分箱
-  ## &ensp;&ensp;2.1[best-ks](best_bin.py)
+  ## &ensp;&ensp;2.1 [best-ks](best_bin.py)
 
 # 3. 分箱转换
   ##  &ensp;&ensp;3.1 [card_tool](card_tool.py)
