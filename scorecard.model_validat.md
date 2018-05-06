@@ -1,5 +1,5 @@
 ```python
-score_card.model_validat(self, x, y="")
+scorecard.model_validat(self, x, y="")
 ```
 计算测试集分数,并且给出predict,以及ks,auc,f1,precision,recall,gini,ar等评价指标
 
