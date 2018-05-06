@@ -2,7 +2,7 @@ Welcome to the scorecard_wiki wiki!
 
 # 1. [特征工程](feature_method.py)
   ## &ensp;&ensp;1.1 分箱前特征工程
-  ## &ensp;&ensp;1.2 分箱后各种工程
+  ## &ensp;&ensp;1.2 分箱后特征工程
 # 2. 变量分箱
   ## &ensp;&ensp;2.1 [自顶向下切分](best_bin.py)
   ## &ensp;&ensp;2.2 [自下向上聚合](aa.py)
