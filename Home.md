@@ -8,10 +8,8 @@ Welcome to the scorecard_wiki wiki!
   ## &ensp;&ensp;2.2 [自底向上聚合](自底向上聚合)
 # 3. [评分卡工具](card_tool.py)
 # 4. 模型拟合及评估   
-  ##  &ensp;&ensp;5.1 [模型拟合及筛选](评分卡)   
-  ##  &ensp;&ensp;5.2 [评估可视化](model_plot.py)   
-# 5. 样本评分   
-     
-# 6. 模型标准化输出   
-  ##  &ensp;&ensp;7.1 [模型输出路径及内容](create_dir.py)   
-  ##  &ensp;&ensp;7.2 [模型输出文档美化设置](excel_beautify_final.py)   
+  ##  &ensp;&ensp;4.1 [模型拟合及筛选](评分卡)   
+  ##  &ensp;&ensp;4.2 [评估可视化](model_plot.py)      
+# 5. 模型输出(display)   
+  ##  &ensp;&ensp;5.1 [模型输出路径及内容](create_dir.py)   
+  ##  &ensp;&ensp;5.2 [模型输出文档美化设置](excel_beautify_final.py)   
