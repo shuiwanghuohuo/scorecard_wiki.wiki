@@ -1,8 +1,8 @@
 Welcome to the scorecard_wiki wiki!
 
 # 1. [特征工程](feature_method.py)
-  ## &ensp;&ensp;1.1 [分箱前特征工程](分箱前)
-  ## &ensp;&ensp;1.2 [分箱后特征工程](分箱后)
+  ## &ensp;&ensp;1.1 [分箱前特征工程](feature_method.py)
+  ## &ensp;&ensp;1.2 [分箱后特征工程](feature_method.py)
 # 2. 变量分箱
   ## &ensp;&ensp;2.1 [自顶向下切分](自顶向下切分)
   ## &ensp;&ensp;2.2 [自底向上聚合](自底向上聚合)
