@@ -1,5 +1,5 @@
 ```python
-LogisticsCard.model_vif(self, data, final_list=self.signi_var, key="")
+LogisticsCard.model_vif(self, data, final_list, key="")
 ```
         计算样本集指标的方差膨胀因子
 
@@ -10,7 +10,7 @@ LogisticsCard.model_vif(self, data, final_list=self.signi_var, key="")
         data:pandas.core.frame.DataFrame
             样本集
 
-        final_list:list,(default=self.signi_var)
+        final_list:list
             最终筛选出的变量列表，不包含常数项
 
         key:float, (default="")
