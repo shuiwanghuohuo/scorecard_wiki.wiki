@@ -5,7 +5,7 @@ Welcome to the scorecard_wiki wiki!
   ## &ensp;&ensp;1.2 分箱后各种工程
 # 2. 变量分箱
   ## &ensp;&ensp;2.1 [自顶向下切分](best_bin.py)
-  ## &ensp;&ensp;2.2 [自下向上聚合]
+  ## &ensp;&ensp;2.2 [自下向上聚合](aa.py)
 # 3. 分箱转换
   ##  &ensp;&ensp;3.1 [card_tool](card_tool.py)
   ##  
