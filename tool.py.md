@@ -1,4 +1,4 @@
-# score_trans
+# 1.score_trans
 ```python
 score_trans(scorecard, now_min, now_max, inplace=False)
 ```
