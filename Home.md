@@ -1,14 +1,14 @@
 Welcome to the scorecard_wiki wiki!
 
 # 1. [特征工程](feature_method.py)
-  ## &ensp1.1分箱前特征工程
-  ## &ensp1.2分箱后各种工程
+  &ensp;## 1.1分箱前特征工程
+  &ensp;## 1.2分箱后各种工程
 # 2. 变量分箱
   ## 2.1[best-ks](best_bin.py)
 
 # 3. 分箱转换
   ##  3.1 [card_tool](card_tool.py)
-  ## 
+  ##  
 # 4. 评分卡配置   
 # 5. 模型拟合及评估   
   ##  5.1 模型拟合及筛选   
