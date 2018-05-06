@@ -1,5 +1,5 @@
 ```python 
-score_card.Logistic(x,y,filter_evidence,p_value,method,class_weight)
+**_class_** scorecard.Logistic(x,y,filter_evidence,p_value,method,class_weight)
 ```
 使用logistics模型构建评分卡
 
