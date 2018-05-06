@@ -1,6 +1,6 @@
-‘’‘ python
+```python
 import card_tool as c_tool
-‘’‘
+```
 # Method
 ### 1. value_replace
 ### 2. _value2woe
