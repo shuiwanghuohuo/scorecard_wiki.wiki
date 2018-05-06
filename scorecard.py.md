@@ -1,4 +1,5 @@
 ```python 
+# 1.初始化评分卡类   
 scorecard = scorecard(black_flag,not_in_list,sc_type,bottom)     
 ```
 
@@ -17,3 +18,8 @@ scorecard = scorecard(black_flag,not_in_list,sc_type,bottom)
 
     bottom : string,(default="sklearn")
         底层,可选sklearn或statsmodels
+
+```python 
+# 2.建立方程     
+scorecard.Logistic(x,y,filter_evidence,p_value,method,class_weight)
+```
