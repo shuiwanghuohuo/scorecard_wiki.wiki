@@ -1,4 +1,4 @@
-API:scorecard = scorecard(black_flag,not_in_list,sc_type,bottom)     
+scorecard = scorecard(black_flag,not_in_list,sc_type,bottom)     
 1. 作用：   
 用于构建评分卡的类，可以快速，便捷的建立评分卡   
 2. 类参数说明：   
