@@ -11,7 +11,7 @@ Welcome to the scorecard_wiki wiki!
   ##  
 # 4. 评分卡配置   
 # 5. 模型拟合及评估   
-  ##  &ensp;&ensp;5.1 [模型拟合及筛选](scorecard.py)   
+  ##  &ensp;&ensp;5.1 [模型拟合及筛选](评分卡)   
   ##  &ensp;&ensp;5.2 [评估可视化](model_plot.py)   
 # 6. 样本评分   
      
