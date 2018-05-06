@@ -1,10 +1,9 @@
 Welcome to the scorecard_wiki wiki!
 
 # 1. 特征工程
-  ## &ensp;&ensp;1.1 [分箱前变量筛选](before_bin)
-  ## &ensp;&ensp;1.2 [自顶向下切分](自顶向下切分)
-  ## &ensp;&ensp;1.3 [自底向上聚合](自底向上聚合)
-  ## &ensp;&ensp;1.4 [分箱后变量筛选](feature_method.py)
+  ## &ensp;&ensp;1.1 [自顶向下切分](自顶向下切分)
+  ## &ensp;&ensp;1.2 [自底向上聚合](自底向上聚合)
+  ## &ensp;&ensp;1.3 [变量筛选](变量筛选)
 # 2. 评分卡工具
   ## &ensp;&ensp;2.1 [卡设置](card_tool.py)
   ## &ensp;&ensp;2.2 [其他工具](tool.py)
