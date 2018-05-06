@@ -1,7 +1,6 @@
 ```python
-scorecard.bagging(self, x, y, filter_evidence, iter_num, sample_num,
-                  bad_rate=0.1, method="newton-cg", test_size=0.4,
-                  p_value=0.05, class_weight=None)
+scorecard.bagging(self, x, y, filter_evidence, iter_num, sample_num, bad_rate=0.1, 
+                  method="newton-cg", test_size=0.4, p_value=0.05, class_weight=None)
 ```
 利用bagging训练模型，主要在黑样本浓度较小时使用，目前只支持对白样本重复采样
 
