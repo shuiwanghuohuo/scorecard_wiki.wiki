@@ -1,8 +1,8 @@
 Welcome to the scorecard_wiki wiki!
 
 # 1. [特征工程](feature_method.py)
-  ## 1.1分箱前特征工程
-  ## 1.2分箱后各种工程
+   ## 1.1分箱前特征工程
+   ## 1.2分箱后各种工程
 # 2. 变量分箱
   ## 2.1[best-ks](best_bin.py)
 
