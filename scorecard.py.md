@@ -1,7 +1,7 @@
 scorecard = scorecard(black_flag,not_in_list,sc_type,bottom)     
 说明：用于构建评分卡的类，可以快速，便捷的建立评分卡  
-Parameter Description
-    ---------------------
+Parameter Description   
+    ---------------------   
     black_flag : sting,(default="label")
         标签列列名
 
