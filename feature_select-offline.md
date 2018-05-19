@@ -1,4 +1,6 @@
 ```python
+from bin_method import best_bin as bb
+from tool_box import tool
 feature_select(data, black_flag="label", processes=None, is_round=False, piece=5, min_interval=2, p_value=0.05, rate=0.05, min_bin_size=50,
                    not_in_list=["None", "NaN", "NA", "nan", None,
                                 "-999", "-999.0", -999, "-1111", "-1111.0", -1111],
