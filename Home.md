@@ -7,8 +7,7 @@ Welcome to the scorecard_wiki wiki!
   ### &ensp;&ensp;&ensp;1.1.3 [人工分箱](人工分箱)
   ## &ensp;&ensp;1.2 [变量筛选](变量筛选)
 # 2. 工具包
-  ## &ensp;&ensp;2.1 [card_tool](card_tool)
-  ## &ensp;&ensp;2.2 [tool](tool.py)
+  ## &ensp;&ensp;2.1 [tool](tool.py)
 # 3. 评分卡
   ## &ensp;&ensp;2.1 [卡设置](card_tool.py)
   ## &ensp;&ensp;2.2 [scorecard_pre](scorecard_pre)
