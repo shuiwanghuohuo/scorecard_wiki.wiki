@@ -2,7 +2,6 @@
 import card_tool as ct
 ct.value_replace(feature_data, bin_score, not_in_list=["None", "NaN", "NA", "nan", None, "-999", "-999.0", -999, "-1111", "-1111.0", -1111], type="bin")
 ```
-    """method"s help string.
 
     测试时的指标值替换
 
@@ -23,4 +22,3 @@ ct.value_replace(feature_data, bin_score, not_in_list=["None", "NaN", "NA", "nan
     Return
     ------
     result : 一个pandas dataframe 包括了每个特征的变量名,单一阈值
-    """
