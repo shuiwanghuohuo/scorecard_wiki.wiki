@@ -7,7 +7,7 @@ feature_select(data, black_flag="label", processes=None, is_round=False, piece=5
                    bin_method="top_down", cut_method='cut_ks', combine_method='combine_iv', corr=False, corr_method="pearson", mic=False,
                    AR=False, gini=False, pearson_chi2=False, likelihood_ratio=False, F_test=False)
 ```
-    通过单一阈值和iv筛选指标
+    计算单一阈值、iv、ks等指标以筛选特征
 
     Parameter Description
     ---------------------
@@ -36,7 +36,7 @@ feature_select(data, black_flag="label", processes=None, is_round=False, piece=5
         空值列表,在列表中的值会被认为空值
 
     bin_method : string,(default="top_down")
-        分bin方法，可以选择top_down（ks，gini，ig）或者down_top（卡方）
+        分bin方法，可以选择top_down（ks，gini，ig）或者down_top（卡方）或者dp（动规）
 
     cut_method : string,(default="cut_ks")
         分bin切分方法,还可以是"cut_gini","cut_ig",只在bin_method="top_down"是生效
