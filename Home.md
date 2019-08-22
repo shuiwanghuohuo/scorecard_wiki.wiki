@@ -16,4 +16,4 @@ Welcome to the scorecard_wiki wiki!
 # 4. 模型输出及结果美化
   ##  &ensp;&ensp;4.1 [模型结果](display.py)   
 # 5. 例子
-  ##  &ensp;&ensp;4.1 [一个完整的例子](sample1.py)   
+  ##  &ensp;&ensp;5.1 [一个完整的例子](sample1.py)   
