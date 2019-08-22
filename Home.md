@@ -4,7 +4,8 @@ Welcome to the scorecard_wiki wiki!
   ## &ensp;&ensp;1.1 [变量分箱](变量分箱)
   ### &ensp;&ensp;&ensp;1.1.1 [自顶向下切分分箱](自顶向下切分)
   ### &ensp;&ensp;&ensp;1.1.2 [自底向上聚合分箱](自底向上聚合)
-  ### &ensp;&ensp;&ensp;1.1.3 [人工分箱](人工分箱)
+  ### &ensp;&ensp;&ensp;1.1.3 [最优分箱](动态规划)
+  ### &ensp;&ensp;&ensp;1.1.4 [人工分箱](人工分箱)
   ## &ensp;&ensp;1.2 [变量筛选](变量筛选)
 # 2. 工具包
   ## &ensp;&ensp;2.1 [tool](tool.py)
