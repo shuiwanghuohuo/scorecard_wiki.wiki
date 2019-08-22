@@ -1,5 +1,6 @@
 ```python
-value2woe(data, filter_evidence, black_flag="label", exclude_column=[], not_in_list=["None", "NaN", "NA", "nan", None, "-999", "-999.0", -999, "-1111", "-1111.0", -1111])
+from tool_box import card_tool as cd_tool
+cd_tool.value2woe(data, filter_evidence, black_flag="label", exclude_column=[], not_in_list=["None", "NaN", "NA", "nan", None, "-999", "-999.0", -999, "-1111", "-1111.0", -1111])
 ```
     将指标值转换为woe
 
@@ -22,4 +23,4 @@ value2woe(data, filter_evidence, black_flag="label", exclude_column=[], not_in_l
 
     Return
     ------
-    woe_data : 带标签列和指标列（筛选后）的spark rdd 或 dataframe
+    woe_data : 带标签列和指标列（筛选后）的dataframe
