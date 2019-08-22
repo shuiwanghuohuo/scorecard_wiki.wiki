@@ -1,7 +1,8 @@
 ```python 
 LogisticsCard.fit(x,y,filter_evidence,p_value,method,class_weight)
 ```
-使用logistics模型构建评分卡
+
+        使用logistics模型构建评分卡
 
         Parameter Description
         ---------------------
@@ -13,6 +14,9 @@ LogisticsCard.fit(x,y,filter_evidence,p_value,method,class_weight)
 
         filter_evidence : pandas.core.frame.DataFrame
             feature_select函数产生的结果
+
+        x_nolabeled : pandas.core.frame.DataFrame
+            未标记的指标woe数据
 
         p_value : float,(default=0.05)
             p_value阈值，小于等于阈值时变量可以被接受
@@ -58,6 +62,14 @@ LogisticsCard.fit(x,y,filter_evidence,p_value,method,class_weight)
             sample_weight (passed through the fit method) if
             sample_weight is specified.
 
+        coef_positive : boolean,(default=True)
+            是否保证回归系数一定为正，默认为True
+
+        coef_positive_method : string,(default="step")
+            保证回归系数方法，默认为步进，每次移除一个变量
+            step:每次移除一个变量
+            all:每次移除所有系数为负的变量
+
         Return
         ------
         self : object
@@ -66,4 +78,3 @@ LogisticsCard.fit(x,y,filter_evidence,p_value,method,class_weight)
             scorecard : 评分卡信息
             signi_var : 显著变量列表
             final_summary : 模型信息
-
