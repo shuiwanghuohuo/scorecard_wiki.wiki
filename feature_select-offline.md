@@ -21,7 +21,7 @@ feature_select(data, black_flag="label", processes=None, is_round=False, piece=5
         是否需要有业务含义的分bin方法
 
     processes : int,(default=None)
-        进程数量,为None时不使用多进程
+        进程数量,为"None"时不使用多进程,为None时使用所有可用进程
 
     piece : int,(default=5)
         每个特征分bin个数
