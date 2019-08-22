@@ -15,6 +15,5 @@ Welcome to the scorecard_wiki wiki!
   ## &ensp;&ensp;3.3 [评分卡](评分卡)
 # 4. 模型输出及结果美化
   ##  &ensp;&ensp;4.1 [模型结果](display.py)   
-
-
-# 5. 一个完整的例子
+# 5. 例子
+  ##  &ensp;&ensp;4.1 [一个完整的例子](sample1.py)   
