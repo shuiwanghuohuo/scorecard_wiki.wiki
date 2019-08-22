@@ -11,7 +11,7 @@ Welcome to the scorecard_wiki wiki!
   ## &ensp;&ensp;2.1 [tool](tool.py)
 # 3. 评分卡
   ## &ensp;&ensp;2.1 [卡工具](card_tool.py)
-  ## &ensp;&ensp;2.2 [scorecard_pre](scorecard_pre)
+  ## &ensp;&ensp;2.2 [训练评分卡前的准备](scorecard_pre)
   ## &ensp;&ensp;2.3 [评分卡](评分卡)
 # 4. 模型输出(display)  
   ##  &ensp;&ensp;4.1 [模型结果](display.py)   
