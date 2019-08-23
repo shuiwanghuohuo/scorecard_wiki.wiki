@@ -63,7 +63,7 @@ LogisticsCard.fit(x,y,filter_evidence,p_value,method,class_weight)
             sample_weight is specified.
 
         coef_positive : boolean,(default=True)
-            是否保证回归系数一定为正，默认为True
+            是否保证回归系数一定为负，默认为True
 
         coef_positive_method : string,(default="step")
             保证回归系数方法，默认为步进，每次移除一个变量
